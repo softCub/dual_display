@@ -1,5 +1,7 @@
 # dual_display
 
+![ss](ss.png)
+
 A new Flutter project.
 
 ## Getting Started
